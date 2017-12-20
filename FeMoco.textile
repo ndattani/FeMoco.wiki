@@ -1,0 +1,3 @@
+**Reiher1**: Optimized with B3LYP/(def2-TZVP,unknown ECP for Mo), S=0, Charge=+3 [@Reiher2017].
+[#Reiher2017]: https://arxiv.org/pdf/1605.03590.pdf  
+
